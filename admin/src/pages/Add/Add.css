@@ -1,0 +1,45 @@
+.add{
+    width: 70%;
+    margin-left: max(5vw,25px);
+    margin-top: 50px;
+    color: #6d6d6d;
+    font-size: 16px;
+}
+
+.add form{
+    gap: 20px;
+}
+
+.add-img-uplode img{
+    width: 120px;
+}
+
+.add-product-name, .add-product-description{
+    width: max(40%,280px);
+}
+
+.add-product-name input, .add-product-description textarea{
+    padding: 10px;
+}
+
+.add-product-price{
+    display: flex;
+    gap: 30px;
+}
+
+.add-product-price select,
+.add-product-price input{
+    width: 100px;
+    flex: 0 0 25px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+.add-but{
+    max-width: 120px;
+    border: none;
+    padding: 10px;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}

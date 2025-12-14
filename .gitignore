@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.env
+backend/.env
+frontend/.env
+uploads/
+dist/
+build/
+.parcel-cache/
+.vercel/
+.netlify/
+*.log
